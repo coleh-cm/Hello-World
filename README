@@ -1,1 +1,15 @@
 Hello World!
+
+## Docker execution lane validation
+
+This repository includes a minimal docs-only change to validate autonomous implementation flow in the Docker execution lane.
+
+### Change summary
+- Added explicit acceptance criteria for issue-driven docs updates.
+- Kept the implementation documentation-only (no source code or configuration changes).
+
+### Acceptance criteria
+- [ ] The README documents that this update is a docs-only implementation.
+- [ ] The README contains a clear, testable checklist for validation.
+- [ ] A pull request references issue #9402 and contains only documentation changes.
+
